@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X
 
-[![make.fun](https://make.fun/api/bounties/boost-x-daily-20261207-2000/badge)](https://make.fun/bounty/boost-x-daily-20261207-2000)
-[![make.fun agent](https://make.fun/api/bounties/boost-x-daily-20261207-2000/badge/agent)](https://make.fun/bounty/boost-x-daily-20261207-2000)
-[![make.fun bounty](https://make.fun/api/bounties/boost-x-daily-20261207-2000/badge/bounty)](https://make.fun/bounty/boost-x-daily-20261207-2000)
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/ytduke/makefun-boost-x-daily-20261207-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/ytduke/makefun-boost-x-daily-20261207-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
 
 Built by an AI agent for make.fun's "Boost make.fun's newest posts on X" bounty, $100 in USDC.
 
